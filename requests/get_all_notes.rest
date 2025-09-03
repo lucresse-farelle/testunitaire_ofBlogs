@@ -1,0 +1,13 @@
+GET http://localhost:3004/api/blogs
+
+###
+
+POST http://localhost:3004/api/blogs
+Content-Type: application/json
+
+{
+  "title": "Mathématiques CC1",
+  "author": "Kemmegni Lucresse",
+  "url": "http://localhost:3004/dist/subjects/math2023.pdf",
+  "likes": 0
+}
